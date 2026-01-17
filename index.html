@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Artist portfolio showcasing original paintings and accepting commission inquiries">
+    <title>Artist Portfolio | Original Paintings & Commissions</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#home" class="logo">Artist Name</a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#commission" class="nav-link">Commissions</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to My Art</h1>
+            <p class="hero-subtitle">Original paintings that capture emotion and beauty</p>
+            <a href="#portfolio" class="cta-button">View Gallery</a>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Portfolio Gallery Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Portfolio</h2>
+            <p class="section-subtitle">A collection of my recent works</p>
+
+            <div class="gallery-grid">
+                <!-- Portfolio items - you can replace with your own images -->
+                <div class="gallery-item">
+                    <img src="images/portfolio/artwork-1.jpg" alt="Artwork 1" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Artwork Title 1</h3>
+                        <p>Medium, Year</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/portfolio/artwork-2.jpg" alt="Artwork 2" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Artwork Title 2</h3>
+                        <p>Medium, Year</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/portfolio/artwork-3.jpg" alt="Artwork 3" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Artwork Title 3</h3>
+                        <p>Medium, Year</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/portfolio/artwork-4.jpg" alt="Artwork 4" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Artwork Title 4</h3>
+                        <p>Medium, Year</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/portfolio/artwork-5.jpg" alt="Artwork 5" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Artwork Title 5</h3>
+                        <p>Medium, Year</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/portfolio/artwork-6.jpg" alt="Artwork 6" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Artwork Title 6</h3>
+                        <p>Medium, Year</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="images/artist-photo.jpg" alt="Artist photo" loading="lazy">
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title">About Me</h2>
+                    <p>
+                        Welcome! I'm a passionate artist specializing in [your medium/style].
+                        My work explores themes of [your themes], drawing inspiration from [your inspiration].
+                    </p>
+                    <p>
+                        With over [X] years of experience, I've developed a unique style that combines
+                        [describe your style]. Each piece is carefully crafted to evoke emotion and
+                        create a lasting connection with the viewer.
+                    </p>
+                    <p>
+                        My work has been featured in [galleries/exhibitions/publications], and I'm
+                        always excited to take on new commissions and collaborate with collectors who
+                        appreciate original art.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Commission Form Section -->
+    <section id="commission" class="commission">
+        <div class="container">
+            <h2 class="section-title">Commission a Piece</h2>
+            <p class="section-subtitle">Let's create something unique together</p>
+
+            <form name="commission" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="commission-form">
+                <!-- Netlify form setup -->
+                <input type="hidden" name="form-name" value="commission">
+
+                <!-- Honeypot field for spam protection -->
+                <p class="hidden">
+                    <label>Don't fill this out if you're human: <input name="bot-field"></label>
+                </p>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+
+                <div class="form-group">
+                    <label for="commission-type">Commission Type *</label>
+                    <select id="commission-type" name="commission-type" required>
+                        <option value="">Select a type</option>
+                        <option value="portrait">Portrait</option>
+                        <option value="landscape">Landscape</option>
+                        <option value="abstract">Abstract</option>
+                        <option value="custom">Custom</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="size">Preferred Size</label>
+                        <input type="text" id="size" name="size" placeholder="e.g., 24x36 inches">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="budget">Budget Range</label>
+                        <input type="text" id="budget" name="budget" placeholder="e.g., $500-$1000">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Tell me about your vision *</label>
+                    <textarea id="message" name="message" rows="6" required placeholder="Describe what you're looking for, including colors, style, subject matter, and any other details..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="timeline">Desired Timeline</label>
+                    <input type="text" id="timeline" name="timeline" placeholder="e.g., 3-4 months">
+                </div>
+
+                <button type="submit" class="submit-button">Submit Commission Request</button>
+
+                <p class="form-note">* Required fields. I'll respond within 48 hours to discuss your project.</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Have questions? I'd love to hear from you</p>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <p><a href="mailto:your.email@example.com">your.email@example.com</a></p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>Social Media</h3>
+                        <div class="social-links">
+                            <a href="https://instagram.com/yourhandle" target="_blank" rel="noopener noreferrer">Instagram</a>
+                            <a href="https://facebook.com/yourpage" target="_blank" rel="noopener noreferrer">Facebook</a>
+                            <a href="https://pinterest.com/yourprofile" target="_blank" rel="noopener noreferrer">Pinterest</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>Location</h3>
+                        <p>City, State/Country</p>
+                    </div>
+                </div>
+
+                <div class="quick-contact-form">
+                    <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+                        <input type="hidden" name="form-name" value="contact">
+
+                        <p class="hidden">
+                            <label>Don't fill this out if you're human: <input name="bot-field"></label>
+                        </p>
+
+                        <div class="form-group">
+                            <label for="contact-name">Name *</label>
+                            <input type="text" id="contact-name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-email">Email *</label>
+                            <input type="email" id="contact-email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-message">Message *</label>
+                            <textarea id="contact-message" name="message" rows="5" required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-button">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Artist Name. All rights reserved.</p>
+            <p class="footer-note">All artwork is original and protected by copyright.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
